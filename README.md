@@ -12,6 +12,7 @@
 
 </div>
 
+> Languages: English | [日本語](README_ja.md) | [简体中文](README_zh-CN.md)
 
 ## Our Vision
 
